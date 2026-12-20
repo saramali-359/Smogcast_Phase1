@@ -1,0 +1,223 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="rX1SmKij7Kfxp0rOqbo6">
+    <mxGraphModel dx="1364" dy="688" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=1;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=16;fontFamily=Helvetica;fontColor=#1A1A1A;" value="&lt;b&gt;SmogCast MPI Domain Decomposition &amp;amp; 1-Cell Halo (Ghost) Exchange (5-Point Stencil)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="35" width="1140" x="20" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="left_panel" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#CCCCCC;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="510" width="520" x="20" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="left_title" parent="1" style="text;html=1;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=13;fontFamily=Helvetica;fontColor=#1A1A1A;" value="&lt;b&gt;(a) 1D Row Decomposition (P = 4 Ranks, Halo Width = 1)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="28" width="490" x="35" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="r0_int" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;Rank 0 — Owned Interior Rows&lt;/b&gt;&lt;br&gt;Rows 0 .. N/4 − 2" vertex="1">
+          <mxGeometry height="54" width="315" x="50" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="r0_edge" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#B3D1FA;strokeColor=#6C8EBF;strokeWidth=2;fontSize=10;fontFamily=Helvetica;" value="Row N/4 − 1 (Rank 0 Owned Bottom Edge)" vertex="1">
+          <mxGeometry height="24" width="315" x="50" y="172" as="geometry" />
+        </mxCell>
+        <mxCell id="r0_bhalo" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#82B366;strokeWidth=1.5;dashed=1;dashPattern=6 4;fontSize=10;fontFamily=Helvetica;fontColor=#2D5A27;" value="Rank 0 Bottom Halo (Copy of Rank 1 Top Row)" vertex="1">
+          <mxGeometry height="24" width="315" x="50" y="196" as="geometry" />
+        </mxCell>
+        <mxCell id="div_01" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=2 4;strokeWidth=1;strokeColor=#999999;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="240" as="sourcePoint" />
+            <mxPoint x="375" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r1_thalo" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EDF4FF;strokeColor=#6C8EBF;strokeWidth=1.5;dashed=1;dashPattern=6 4;fontSize=10;fontFamily=Helvetica;fontColor=#2F5597;" value="Rank 1 Top Halo (Copy of Rank 0 Bottom Row)" vertex="1">
+          <mxGeometry height="24" width="315" x="50" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="r1_tedge" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#B9E0B6;strokeColor=#82B366;strokeWidth=2;fontSize=10;fontFamily=Helvetica;" value="Row N/4 (Rank 1 Owned Top Edge)" vertex="1">
+          <mxGeometry height="24" width="315" x="50" y="284" as="geometry" />
+        </mxCell>
+        <mxCell id="r1_int" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;Rank 1 — Owned Interior Rows&lt;/b&gt;&lt;br&gt;Rows N/4 + 1 .. N/2 − 2" vertex="1">
+          <mxGeometry height="54" width="315" x="50" y="308" as="geometry" />
+        </mxCell>
+        <mxCell id="r1_bedge" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#B9E0B6;strokeColor=#82B366;strokeWidth=2;fontSize=10;fontFamily=Helvetica;" value="Row N/2 − 1 (Rank 1 Owned Bottom Edge)" vertex="1">
+          <mxGeometry height="24" width="315" x="50" y="362" as="geometry" />
+        </mxCell>
+        <mxCell id="r1_bhalo" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#D6B656;strokeWidth=1.5;dashed=1;dashPattern=6 4;fontSize=10;fontFamily=Helvetica;fontColor=#8C6D1F;" value="Rank 1 Bottom Halo (Copy of Rank 2 Top Row)" vertex="1">
+          <mxGeometry height="24" width="315" x="50" y="386" as="geometry" />
+        </mxCell>
+        <mxCell id="div_12" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=2 4;strokeWidth=1;strokeColor=#999999;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="430" as="sourcePoint" />
+            <mxPoint x="375" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r2_thalo" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#82B366;strokeWidth=1.5;dashed=1;dashPattern=6 4;fontSize=10;fontFamily=Helvetica;fontColor=#2D5A27;" value="Rank 2 Top Halo (Copy of Rank 1 Bottom Row)" vertex="1">
+          <mxGeometry height="24" width="315" x="50" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="r23_box" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;Rank 2 &amp;amp; Rank 3 — Remaining Row Strips&lt;/b&gt;&lt;br&gt;&lt;i&gt;(Identical 1-cell North/South halo exchange pattern)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="46" width="315" x="50" y="474" as="geometry" />
+        </mxCell>
+        <mxCell id="arr_0to1" edge="1" parent="1" style="curved=1;endArrow=block;endFill=1;html=1;strokeColor=#2F5597;strokeWidth=2;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="415" y="228" />
+            </Array>
+            <mxPoint x="365" y="184" as="sourcePoint" />
+            <mxPoint x="365" y="272" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arr_1to0" edge="1" parent="1" style="curved=1;endArrow=block;endFill=1;html=1;strokeColor=#38761D;strokeWidth=2;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="448" y="252" />
+            </Array>
+            <mxPoint x="365" y="296" as="sourcePoint" />
+            <mxPoint x="365" y="208" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_ex01" parent="1" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=10;fontFamily=Helvetica;fontColor=#333333;" value="&lt;b&gt;MPI_Sendrecv&lt;/b&gt;&lt;br&gt;1 row = 8N bytes&lt;br&gt;each way / step" vertex="1">
+          <mxGeometry height="46" width="90" x="445" y="216" as="geometry" />
+        </mxCell>
+        <mxCell id="arr_1to2" edge="1" parent="1" style="curved=1;endArrow=block;endFill=1;html=1;strokeColor=#38761D;strokeWidth=2;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="415" y="418" />
+            </Array>
+            <mxPoint x="365" y="374" as="sourcePoint" />
+            <mxPoint x="365" y="462" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arr_2to1" edge="1" parent="1" style="curved=1;endArrow=block;endFill=1;html=1;strokeColor=#B7950B;strokeWidth=2;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="448" y="442" />
+            </Array>
+            <mxPoint x="365" y="486" as="sourcePoint" />
+            <mxPoint x="365" y="398" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_ex12" parent="1" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=10;fontFamily=Helvetica;fontColor=#333333;" value="&lt;b&gt;MPI_Sendrecv&lt;/b&gt;&lt;br&gt;North/South&lt;br&gt;halo swap" vertex="1">
+          <mxGeometry height="46" width="90" x="445" y="406" as="geometry" />
+        </mxCell>
+        <mxCell id="left_note" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=10;fontFamily=Helvetica;fontColor=#444444;" value="&lt;i&gt;Contiguous rows in C++ row-major memory — zero packing overhead; 2 halo exchanges/step per interior rank.&lt;/i&gt;" vertex="1">
+          <mxGeometry height="32" width="490" x="35" y="532" as="geometry" />
+        </mxCell>
+        <mxCell id="right_panel" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#CCCCCC;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="510" width="600" x="560" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="right_title" parent="1" style="text;html=1;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=13;fontFamily=Helvetica;fontColor=#1A1A1A;" value="&lt;b&gt;(b) 2D Block Decomposition (2 × 2 = 4 Ranks, 5-Point Stencil)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="28" width="570" x="575" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="b0_own" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;Rank 0&lt;/b&gt;&lt;br&gt;Top-Left Subdomain&lt;br&gt;(N/2 × N/2 owned cells)" vertex="1">
+          <mxGeometry height="125" width="165" x="610" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="b0_ehalo" parent="1" style="rounded=0;whiteSpace=wrap;html=1;horizontal=0;fillColor=#E8F5E9;strokeColor=#82B366;strokeWidth=1.5;dashed=1;dashPattern=6 4;fontSize=10;fontFamily=Helvetica;fontColor=#2D5A27;" value="E-Halo (R1)" vertex="1">
+          <mxGeometry height="125" width="22" x="775" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="b0_shalo" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#D6B656;strokeWidth=1.5;dashed=1;dashPattern=6 4;fontSize=10;fontFamily=Helvetica;fontColor=#8C6D1F;" value="S-Halo (from Rank 2)" vertex="1">
+          <mxGeometry height="22" width="165" x="610" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="b1_own" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;Rank 1&lt;/b&gt;&lt;br&gt;Top-Right Subdomain&lt;br&gt;(N/2 × N/2 owned cells)" vertex="1">
+          <mxGeometry height="125" width="165" x="945" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="b1_whalo" parent="1" style="rounded=0;whiteSpace=wrap;html=1;horizontal=0;fillColor=#EDF4FF;strokeColor=#6C8EBF;strokeWidth=1.5;dashed=1;dashPattern=6 4;fontSize=10;fontFamily=Helvetica;fontColor=#2F5597;" value="W-Halo (R0)" vertex="1">
+          <mxGeometry height="125" width="22" x="923" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="b1_shalo" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F3E8FD;strokeColor=#9673A6;strokeWidth=1.5;dashed=1;dashPattern=6 4;fontSize=10;fontFamily=Helvetica;fontColor=#5B3A70;" value="S-Halo (from Rank 3)" vertex="1">
+          <mxGeometry height="22" width="165" x="945" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="b2_own" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;strokeWidth=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;Rank 2&lt;/b&gt;&lt;br&gt;Bottom-Left Subdomain&lt;br&gt;(N/2 × N/2 owned cells)" vertex="1">
+          <mxGeometry height="125" width="165" x="610" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="b2_nhalo" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EDF4FF;strokeColor=#6C8EBF;strokeWidth=1.5;dashed=1;dashPattern=6 4;fontSize=10;fontFamily=Helvetica;fontColor=#2F5597;" value="N-Halo (from Rank 0)" vertex="1">
+          <mxGeometry height="22" width="165" x="610" y="353" as="geometry" />
+        </mxCell>
+        <mxCell id="b2_ehalo" parent="1" style="rounded=0;whiteSpace=wrap;html=1;horizontal=0;fillColor=#F3E8FD;strokeColor=#9673A6;strokeWidth=1.5;dashed=1;dashPattern=6 4;fontSize=10;fontFamily=Helvetica;fontColor=#5B3A70;" value="E-Halo (R3)" vertex="1">
+          <mxGeometry height="125" width="22" x="775" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="b3_own" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;strokeWidth=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;Rank 3&lt;/b&gt;&lt;br&gt;Bottom-Right Subdomain&lt;br&gt;(N/2 × N/2 owned cells)" vertex="1">
+          <mxGeometry height="125" width="165" x="945" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="b3_nhalo" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#82B366;strokeWidth=1.5;dashed=1;dashPattern=6 4;fontSize=10;fontFamily=Helvetica;fontColor=#2D5A27;" value="N-Halo (from Rank 1)" vertex="1">
+          <mxGeometry height="22" width="165" x="945" y="353" as="geometry" />
+        </mxCell>
+        <mxCell id="b3_whalo" parent="1" style="rounded=0;whiteSpace=wrap;html=1;horizontal=0;fillColor=#FFF8E1;strokeColor=#D6B656;strokeWidth=1.5;dashed=1;dashPattern=6 4;fontSize=10;fontFamily=Helvetica;fontColor=#8C6D1F;" value="W-Halo (R2)" vertex="1">
+          <mxGeometry height="125" width="22" x="923" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="arr_2d_top" edge="1" parent="1" style="startArrow=block;startFill=1;endArrow=block;endFill=1;html=1;strokeColor=#444444;strokeWidth=2;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FAFAFA;" value="1-col halo&lt;br&gt;exchange">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="799" y="182" as="sourcePoint" />
+            <mxPoint x="921" y="182" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arr_2d_bot" edge="1" parent="1" style="startArrow=block;startFill=1;endArrow=block;endFill=1;html=1;strokeColor=#444444;strokeWidth=2;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FAFAFA;" value="1-col halo&lt;br&gt;exchange">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="799" y="437" as="sourcePoint" />
+            <mxPoint x="921" y="437" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arr_2d_left" edge="1" parent="1" style="startArrow=block;startFill=1;endArrow=block;endFill=1;html=1;strokeColor=#444444;strokeWidth=2;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FAFAFA;" value="1-row halo exchange">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="692" y="269" as="sourcePoint" />
+            <mxPoint x="692" y="351" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arr_2d_right" edge="1" parent="1" style="startArrow=block;startFill=1;endArrow=block;endFill=1;html=1;strokeColor=#444444;strokeWidth=2;fontSize=10;fontFamily=Helvetica;labelBackgroundColor=#FAFAFA;" value="1-row halo exchange">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1027" y="269" as="sourcePoint" />
+            <mxPoint x="1027" y="351" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="no_corners" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF5F5;strokeColor=#B85450;strokeWidth=1.5;dashed=1;fontSize=10;fontFamily=Helvetica;fontColor=#B85450;" value="&lt;b&gt;No Diagonal&lt;br&gt;Corner Halos&lt;/b&gt;&lt;br&gt;&lt;i&gt;(5-point stencil)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="52" width="116" x="802" y="284" as="geometry" />
+        </mxCell>
+        <mxCell id="right_note" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;strokeColor=none;fillColor=none;fontSize=10;fontFamily=Helvetica;fontColor=#444444;" value="&lt;i&gt;Lower perimeter-to-area ratio for large P (P ≥ 16); column halos require MPI_Type_vector or buffer packing.&lt;/i&gt;" vertex="1">
+          <mxGeometry height="36" width="570" x="575" y="528" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CCCCCC;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="76" width="1140" x="20" y="592" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_icon1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="24" width="36" x="45" y="618" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_txt1" parent="1" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=10;fontFamily=Helvetica;" value="&lt;b&gt;Owned Interior Cells&lt;/b&gt;&lt;br&gt;Updated locally each time step" vertex="1">
+          <mxGeometry height="36" width="180" x="90" y="612" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_icon2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#82B366;strokeWidth=1.5;dashed=1;dashPattern=6 4;" value="" vertex="1">
+          <mxGeometry height="24" width="36" x="295" y="618" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_txt2" parent="1" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=10;fontFamily=Helvetica;" value="&lt;b&gt;1-Cell Halo / Ghost Buffer&lt;/b&gt;&lt;br&gt;Read-only copy from neighbor rank" vertex="1">
+          <mxGeometry height="36" width="205" x="340" y="612" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_icon3" edge="1" parent="1" style="startArrow=block;startFill=1;endArrow=block;endFill=1;html=1;strokeColor=#444444;strokeWidth=2;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="570" y="630" as="sourcePoint" />
+            <mxPoint x="615" y="630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="leg_txt3" parent="1" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=10;fontFamily=Helvetica;" value="&lt;b&gt;Per-Step Halo Exchange&lt;/b&gt;&lt;br&gt;MPI_Sendrecv or MPI_Isend / MPI_Irecv" vertex="1">
+          <mxGeometry height="36" width="215" x="625" y="612" as="geometry" />
+        </mxCell>
+        <mxCell id="st_lbl" parent="1" style="text;html=1;align=right;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=10;fontFamily=Helvetica;" value="&lt;b&gt;5-Point Stencil:&lt;/b&gt;&lt;br&gt;(Halo Width = 1)" vertex="1">
+          <mxGeometry height="36" width="115" x="865" y="612" as="geometry" />
+        </mxCell>
+        <mxCell id="st_c" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;fontSize=9;fontFamily=Helvetica;" value="&lt;b&gt;C&lt;/b&gt;" vertex="1">
+          <mxGeometry height="18" width="18" x="1015" y="621" as="geometry" />
+        </mxCell>
+        <mxCell id="st_n" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;strokeWidth=1;fontSize=9;fontFamily=Helvetica;" value="N" vertex="1">
+          <mxGeometry height="18" width="18" x="1015" y="603" as="geometry" />
+        </mxCell>
+        <mxCell id="st_s" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;strokeWidth=1;fontSize=9;fontFamily=Helvetica;" value="S" vertex="1">
+          <mxGeometry height="18" width="18" x="1015" y="639" as="geometry" />
+        </mxCell>
+        <mxCell id="st_w" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;strokeWidth=1;fontSize=9;fontFamily=Helvetica;" value="W" vertex="1">
+          <mxGeometry height="18" width="18" x="997" y="621" as="geometry" />
+        </mxCell>
+        <mxCell id="st_e" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;strokeWidth=1;fontSize=9;fontFamily=Helvetica;" value="E" vertex="1">
+          <mxGeometry height="18" width="18" x="1033" y="621" as="geometry" />
+        </mxCell>
+        <mxCell id="st_note" parent="1" style="text;html=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=9;fontFamily=Helvetica;fontColor=#444444;" value="Reads C, N, S,&lt;br&gt;E, W only" vertex="1">
+          <mxGeometry height="32" width="85" x="1058" y="614" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
